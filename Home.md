@@ -1,7 +1,9 @@
 Welcome to the pydic wiki!
 
 -How to use
-![](https://github.com/chanho9/pydic/blob/master/img2.png)
+
+<img src="https://github.com/chanho9/pydic/blob/master/img2.png" width = "400">
+
 1. Insert the key word
 2. Find by key word
 3. Select title
