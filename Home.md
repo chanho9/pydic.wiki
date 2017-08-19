@@ -1,7 +1,7 @@
 Welcome to the pydic wiki!
 
 -How to use
-![](https://github.com/chanho9/pydic/blob/master/pyDic/img2.png)
+![](https://github.com/chanho9/pydic/blob/master/img2.png)
 1. Insert the key word
 2. Find by key word
 3. Select title
@@ -9,7 +9,7 @@ Welcome to the pydic wiki!
 5. Explain text will become when you press the Select button
 6. Code will become when you press the Select button
 
-![](https://github.com/chanho9/pydic/blob/master/pyDic/img1.png)
+![](https://github.com/chanho9/pydic/blob/master/img1.png)
 
 1~4 Enter the content you want to search.
 
